@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b3d2e"/>
+  <circle cx="236" cy="236" r="150" fill="#e01b2f"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#ffd21f" stroke-width="10"/>
+  <g stroke="#ffd21f" stroke-width="14" stroke-linecap="round">
+    <path d="M256 60v52M256 400v52M60 256h52M400 256h52"/>
+  </g>
+  <path fill="#0b0f14" d="M256 128c26 0 46 20 46 46 0 15-7 29-18 37l10 22 52 22 44 82-22 15-40-62-15 7 22 126-30 89h-33l18-85-22-74-22 74 18 85h-33l-30-89 22-126-15-7-40 62-22-15 44-82 52-22 10-22c-11-8-18-22-18-37 0-26 20-46 46-46z"/>
+  <text x="256" y="470" text-anchor="middle" font-family="Arial" font-size="44" font-style="italic" fill="#1fbf3a">ARMY BASE</text>
+</svg>

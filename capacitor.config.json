@@ -1,0 +1,6 @@
+{
+  "appId": "com.anas.bdarmybase",
+  "appName": "BD Army Base",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
